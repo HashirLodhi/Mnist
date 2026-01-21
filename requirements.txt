@@ -1,0 +1,21 @@
+# Core Machine Learning Libraries
+tensorflow>=2.13.0
+keras>=2.13.0
+
+# Data Manipulation and Analysis
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Machine Learning Metrics
+scikit-learn>=1.0.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Additional Utilities
+pillow>=8.0.0
